@@ -1,4 +1,4 @@
-# Hi, I'm [Partha Mondal] 👋
+# Hi, I'm Partha Mondal 👋
 
 ### Computer Science Student 
 
@@ -23,3 +23,17 @@ partha255mondal@gmail.com
 ### 📊 GitHub Stats
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=parthamondals&show_icons=true&theme=dark)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=parthamondals&layout=compact&theme=dark)
+
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake-dark.svg" />
+
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake.svg" />
+
+  <img alt="GitHub contribution snake"
+    src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake.svg" />
+</picture>
