@@ -15,13 +15,10 @@ My GitHub is a collection of **college assignments, experiments, and personal pr
 
 ---
 ### 🛠️ Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)
 
-### 🌐 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parthamondals/)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](partha255mondal@gmail.com)
+### 🌐 Email me at - 
+partha255mondal@gmail.com
 
 ### 📊 GitHub Stats
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=parthamondals&show_icons=true&theme=dark)
