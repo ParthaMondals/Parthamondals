@@ -1,7 +1,5 @@
 # Hi, I'm [Partha Mondal] 👋
 
-![](https://komarev.com/ghpvc/?username=your-github-username&color=green)
-
 ### Computer Science Student 
 
 🎓 Pursuing M.Sc. in Computer Science at University of Calcutta
@@ -17,7 +15,7 @@ My GitHub is a collection of **college assignments, experiments, and personal pr
 
 ---
 ### 🛠️ Tech Stack
-[![My Skills](https://skillicons.dev/icons?i=py,c,postgres,notion)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,c,postgres,linux,notion)](https://skillicons.dev)
 
 ### 🌐 Email me at - 
 partha255mondal@gmail.com
